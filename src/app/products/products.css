@@ -1,0 +1,136 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+
+    }
+
+    .InfoShop{
+      position: relative;
+      top: 1050px;
+    }
+
+    main {
+      max-width: 1000px;
+      width: 100%;
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    h1 {
+      text-align: center;
+      color: rgb(255, 255, 255);
+      margin-bottom: 0.5rem;
+      font-family:'Times New Roman', Times, serif;
+      background-color: #6abea9;
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    h5{
+      text-align: center;
+      color: #252525;
+    }
+
+    h6{
+      text-align: center;
+      color: #4e4e4e;
+    }
+    .Contact{
+      text-align: center;
+      color: #202020;
+    }
+
+    .cart-counter {
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+      color: #001b04;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product-card {
+      height: 350px;
+      background-color: #241414;
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+      position:relative;
+      top: 50px;
+    }
+
+    .product-card img {
+      width: 100%;
+      max-width: 150px;
+      height: auto;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-card h3 {
+      margin: 0.5rem 0;
+    }
+
+    .product-card p {
+      margin: 0.5rem 0;
+      font-weight: bold;
+      color: #ffdd00;
+    }
+
+    .product-card button {
+      padding: 0.5rem 1rem;
+      margin: 0.3rem;
+      border: none;
+      border-radius: 10px;
+      background-color: #52e000;
+      color: #ffffff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .product-card button:hover {
+      background-color: #30003b;
+    }
+
+    .cart {
+      border-radius: 10px;
+      border: 10px solid #6d303a;
+      padding: 5px;
+      margin-bottom: 20px;
+      width: 700px;
+      background: #241414;
+      position: fixed;
+      top: 140px
+
+
+    }
+    .cart h2 {
+      margin: 0 0 10px 0;
+    }
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+    .total {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .cart-counter{
+      color: #ffffff;
+      border: 10px solid #6d303a;
+      background:#241414;
+      width: 100px;
+      height: 50px;
+      border-radius: 10px;
+    }
+

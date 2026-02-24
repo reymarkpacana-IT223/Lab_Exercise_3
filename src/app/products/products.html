@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShoeShop Online</title>
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+  <main>
+    <h1>Welcome to SHOnlinE</h1>
+  <div class="InfoShop">
+    <h5>Step-in style! Trendy, comfy shoe delivered to your door.</h5>
+    <h6>shopshoe@gmail.com</h6>
+    <h6>0975-251-215</h6>
+  </div>
+    <!-- Cart Section -->
+    <div class="cart">
+      <h2>Shopping Cart</h2>
+      <div id="cart-items"></div>
+      <div class="total">Total: ₱<span id="cart-total">0.00</span></div>
+    </div>
+
+    <div class="cart-counter">Items in cart: <span id="cart-count">0</span></div>
+
+    <div class="products">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="newbalance.jpg" alt="Sneakers">
+        <h3>(SNEAKERS) - NEWBalance</h3>
+        <p>₱3,500.00</p>
+        <button onclick="addToCart('NEWBalance', 3500)">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="loafers.jpg" alt="Loafers">
+        <h3>(LOAFERS) MEN's Loafers</h3>
+        <p>₱3,799.00</p>
+        <button onclick="addToCart('MEN Loafers', 3799)">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="boots.jpg" alt="Boots">
+        <h3>(BOOTS) Shorty Iv Boots Black</h3>
+        <p>₱7,499.00</p>
+        <button onclick="addToCart('Shorty Iv Boots', 7499)">Add to Cart</button>
+      </div>
+
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="oxfords.jpg" alt="Oxfords">
+        <h3>(OXFORDS) Singleton</h3>
+        <p>₱2,500.00</p>
+        <button onclick="addToCart('Singleton Oxford', 2500)">Add to Cart</button>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <img src="sandals.jpg" alt="Sandals">
+        <h3>(SANDALS) Danna Chunky Sandals</h3>
+        <p>₱1,439.00</p>
+        <button onclick="addToCart('Danna Sandals', 1439)">Add to Cart</button>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="slippers.jpg" alt="Slippers">
+        <h3>(SLIPPERS) SCOTTIE SLIDERS</h3>
+        <p>₱1,099.00</p>
+        <button onclick="addToCart('SCOTTIE SLIDERS', 1099)">Add to Cart</button>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card">
+        <img src="casual.jpg" alt="casual">
+        <h3>(CASUAL) Shoes BLUE</h3>
+        <p>₱1,099.00</p>
+        <button onclick="addToCart('Singleton Oxford', 1099)">Add to Cart</button>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card">
+        <img src="nike.jpg" alt="nike">
+        <h3>(NIKE) 18 Women's Road Running Shoes</h3>
+        <p>₱4,716.00</p>
+        <button onclick="addToCart('Danna Sandals', 4716)">Add to Cart</button>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="product-card">
+        <img src="puma.jpg" alt="puma">
+        <h3>(PUMA) Speedcat OG</h3>
+        <p>₱7,130.00</p>
+        <button onclick="addToCart('SCOTTIE SLIDERS', 7130)">Add to Cart</button>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="product-card">
+        <img src="adidas.jpg" alt="adidas">
+        <h3>(ADIDAS) WMNS Samba LT 'Black White</h3>
+        <p>₱7,300.00</p>
+        <button onclick="addToCart('SCOTTIE SLIDERS', 7300)">Add to Cart</button>
+      </div>
+
+      <!-- Add other products similarly with name and price -->
+
+    </div>
+  </main>
+
+  <script>
+    let cartCount = 0;
+    let cartTotal = 0;
+    const cartItemsDiv = document.getElementById('cart-items');
+    const cartTotalSpan = document.getElementById('cart-total');
+    const cartCountSpan = document.getElementById('cart-count');
+
+    function addToCart(productName, price) {
+      // Increase count
+      cartCount++;
+      cartCountSpan.innerText = cartCount;
+
+      // Update total
+      cartTotal += price;
+      cartTotalSpan.innerText = cartTotal.toFixed();
+
+      // Show in cart
+      const itemDiv = document.createElement('div');
+      itemDiv.classList.add('cart-item');
+      itemDiv.innerHTML = `<span>${productName}</span> <span>₱${price.toFixed(2)}</span>`;
+      cartItemsDiv.appendChild(itemDiv);
+
+      alert(`${productName} added to cart!`);
+    }
+  </script>
+</body>
+</html>
